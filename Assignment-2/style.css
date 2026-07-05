@@ -1,0 +1,141 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: white;
+    font-family:'Arial', sans-serif;
+    font-weight: 400;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 200px;
+    position: 100%;
+}
+
+.nav1{
+    display: flex;
+    align-items: center;
+    position: 100%;
+}
+
+.nav1 img{
+    height: 80px;
+}
+
+.nav2{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+}
+
+.nav2 h4{
+    height: 25px;
+    align-items: center;
+}
+
+.btn1{
+    font-size:16px;
+    height: 35px;
+    width: 9%;
+    background-color: rgba(20,20,20);
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 8px;
+}
+
+.heading{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 80px;
+    font-size: 70px;
+    height: 50px;
+}
+
+.buble{
+    display: flex;
+    align-items:center;
+    justify-content: space-evenly;
+    padding: 20px 600px;
+    margin-top: 100px;
+}
+
+.first{
+    font-size:16px; 
+    height: 35px;
+    width: 12%;
+    display: inline-block;
+    background-color: rgb(247, 40, 40);
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 100px;
+}
+
+.btn2{
+    font-size:16px; 
+    height: 35px;
+    width: 12%;
+    display: inline-block;
+    background-color: rgba(20,20,20);
+    color: white;
+    border: 1.5px solid white;
+    border-radius: 100px;
+}
+
+.cards{
+    display: flex;
+    max-width: 1200px;
+    gap: 20px;
+    justify-content: center;
+    position: relative;
+    margin: 40px auto;
+}
+
+.blog-card{
+    background-color: #0b0b0b;
+    border-radius: 10px;
+    width: 300px;
+    margin-bottom: 100px;
+    overflow: hidden;
+}
+
+.card-img{
+    width: 300px;
+    height: 200px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+
+.card-content{
+    width:250px;
+    font-size: 16px;
+    padding: 20px 10px 20px 20px;
+}
+
+.tag {
+    display: inline-block;    
+    padding: 3px 14px;        
+    border-radius: 20px;      
+    font-size: 14px;          
+    font-weight: bold;        
+    color: #ff6b4a;          
+    background-color: rgba(255, 107, 74, 0.15); 
+}
+
+.card-content h3{
+    margin: 10px 0;
+}
+
+.card-date{
+    font-size: 14px;
+    color: #999;
+}
